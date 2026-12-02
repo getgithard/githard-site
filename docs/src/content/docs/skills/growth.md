@@ -19,7 +19,7 @@ Before contributing to a project you depend on, GitHard checks what it says abou
 bash ~/githard/skills/growth/ai-policy-check.sh OWNER/REPO
 ```
 
-It prints every line in the usual policy files that mentions AI. If the project bans AI help, GitHard doesn't contribute. "No policy found" isn't permission.
+It prints every line in the usual policy files, `AGENTS.md` included, that mentions AI. If the project bans AI help, GitHard doesn't contribute. "No policy found" isn't permission.
 
 ## Measure every channel
 
