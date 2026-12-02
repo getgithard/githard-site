@@ -35,4 +35,4 @@ It creates the repo if needed and is safe to run again. Once the repo has a rule
 bash ~/githard/skills/org-setup/org-audit.sh ORG
 ```
 
-Settings only owners can see come back `unknown` for anyone else, never `ok`. The owner count needs you to be a member of the org, since anyone else only sees the public ones.
+Add `--skip "verified domain"` for something that's off on purpose. Any item's name works, without the detail in brackets, so `--skip "two or more owners"` covers `two or more owners (1)`. Settings only owners can see come back `unknown` for anyone else, never `ok`. The owner count needs you to be a member of the org, since anyone else only sees the public ones.
