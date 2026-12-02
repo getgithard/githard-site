@@ -36,12 +36,13 @@ It prints one line per item:
 ok       README
 missing  SECURITY
 missing  Actions pinned to full commit SHAs: actions/checkout@v4
+missing  workflows set top-level permissions: .github/workflows/test.yml
 unknown  private vulnerability reporting (needs gh and an owner/repo)
 ```
 
 `unknown` means it couldn't reach that setting, usually because `gh` isn't signed in or you don't have access. GitHard reports those as unchecked, never as fine. The script exits `1` if anything is missing.
 
-If you've left something off on purpose, such as Discussions on a repo whose questions go elsewhere, list its name exactly as the audit prints it on its own line in `.github/audit-skip`. It then shows as `skipped`, and the audit doesn't fail on it.
+If you've left something off on purpose, such as Discussions on a repo whose questions go elsewhere, list its name exactly as the audit prints it on its own line in `.github/audit-skip`. For an item that lists details after a colon, like the unpinned actions, the name before the colon is enough. It then shows as `skipped`, and the audit doesn't fail on it.
 
 ## Why the ruleset doesn't require up-to-date branches
 

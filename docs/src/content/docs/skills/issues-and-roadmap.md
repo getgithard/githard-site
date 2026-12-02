@@ -33,7 +33,8 @@ bash ~/githard/skills/issues-and-roadmap/issue-health.sh OWNER/REPO
 
 ```
 needs    #41 improve search  (no type, no "Done when")
+needs    #44 sync is slow  (not on the board)
 pool     6 ready to pick up, target 10: scope 4 more
 ```
 
-It exits `1` when there's work to do, and `2` when GitHub didn't answer.
+When the repo's owner has a project board, every open issue needs a card on it with a Size. It exits `1` when there's work to do, and `2` when GitHub didn't answer.

@@ -13,6 +13,7 @@ An org's page is the first thing people see. `org-setup` sets one up, or audits 
 - An avatar.
 - A public `.github` repo with `profile/README.md` (the org's front page) and default community files that every repo without its own copy inherits.
 - A verified domain.
+- Two or more owners, so the org isn't one lost phone away from being locked.
 - Pinned repos.
 - Members get read access by default.
 - Two-factor authentication required, after checking it removes nobody.
@@ -34,4 +35,4 @@ It creates the repo if needed and is safe to run again. Once the repo has a rule
 bash ~/githard/skills/org-setup/org-audit.sh ORG
 ```
 
-Settings only owners can see come back `unknown` for anyone else, never `ok`.
+Settings only owners can see come back `unknown` for anyone else, never `ok`. The owner count needs you to be a member of the org, since anyone else only sees the public ones.

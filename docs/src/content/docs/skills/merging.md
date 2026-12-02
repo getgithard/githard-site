@@ -21,6 +21,7 @@ bash ~/githard/skills/merging/merge-when-green.sh OWNER/REPO 41
 - It merges with `--match-head-commit`, so a push that lands after the checks pass can't slip in.
 - When a check fails, it reads the log. A download flake (a 5xx, a timeout, a reset) gets the failed jobs rerun, twice at most. Anything else stops it.
 - An empty answer from GitHub means "ask again", never "done".
+- Now and then GitHub leaves a check saying "in progress" after its run has finished. The script names that check and prints `gh run rerun --job <ID>`, which clears it. It never merges past it.
 - It won't touch a PR from a fork. Review that with [fork-pr-safety](/skills/fork-pr-safety/) and merge it by hand.
 
 ## Several PRs
