@@ -17,7 +17,7 @@ GitHard won't cut a release while the milestone still has open issues or PRs. Ei
 
 ## A draft you can check
 
-GitHard ships a release workflow you start by hand. It builds, writes `SHA256SUMS`, attests build provenance for every file, and creates a **draft** release. It never publishes. Then:
+GitHard ships a release workflow you start by hand. It builds, writes `SHA256SUMS`, attests build provenance for every file, attaches that attestation as `attestation.sigstore.json` so anyone can check a download offline, and creates a **draft** release. It never publishes. Then:
 
 ```sh
 bash ~/githard/skills/releases/verify-release.sh OWNER/REPO v1.3.0
@@ -26,6 +26,7 @@ bash ~/githard/skills/releases/verify-release.sh OWNER/REPO v1.3.0
 ```
 ok    checksums match SHA256SUMS
 ok    every asset has a build attestation from OWNER/REPO
+ok    every asset matches the attached attestation.sigstore.json
 v1.3.0 is ready to publish: gh release edit v1.3.0 -R OWNER/REPO --draft=false
 ```
 
