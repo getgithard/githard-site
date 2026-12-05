@@ -5,7 +5,7 @@ description: How GitHard decides what to do, and when it stops to ask you.
 
 Each GitHard skill is a set of instructions Claude loads when your request needs it. You don't call skills by name. Say what you want, like "get this repo ready to go public" or "can I approve CI on this fork PR?", and Claude picks the skill that fits.
 
-If your request lands on a skill that isn't built yet, GitHard says so in its first sentence, then gives general advice that's clearly marked as general.
+Every skill on these pages is built. If a future request lands on one that's only planned, GitHard says so in its first sentence, then gives general advice that's clearly marked as general.
 
 ## When it asks you first
 

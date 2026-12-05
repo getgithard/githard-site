@@ -9,6 +9,7 @@ export default defineConfig({
 			title: 'GitHard docs',
 			logo: { src: './src/assets/tank-head.png', alt: 'Tank the bulldog' },
 			favicon: '/favicon.png',
+			head: [{ tag: 'meta', attrs: { property: 'og:image', content: 'https://githard.dev/img/social.png' } }],
 			customCss: ['./src/styles/githard.css'],
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/getgithard/githard' }],
 			editLink: { baseUrl: 'https://github.com/getgithard/githard-site/edit/main/docs/' },

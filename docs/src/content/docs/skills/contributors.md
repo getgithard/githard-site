@@ -31,7 +31,7 @@ GitHard runs this at the start of each session. To run it yourself from a clone 
 bash ~/githard/skills/contributors/unanswered.sh OWNER/REPO
 ```
 
-It lists outside PRs with no maintainer reply yet (`unanswered`), and PRs quiet for 30 days (`check-in`) or 60 days (`decide`). Bots and maintainers' own PRs are skipped. If GitHub doesn't answer, it exits `2` and says `unknown`, never "nothing owed".
+It lists outside PRs with no maintainer reply yet, and outside issues where a claim or question is still waiting on you (`unanswered`). PRs quiet for 30 days get `check-in`, and 60 days gets `decide`. Bots and maintainers' own PRs are skipped. If GitHub doesn't answer, it exits `2` and says `unknown`, never "nothing owed".
 
 ## An AI policy
 
