@@ -8,6 +8,7 @@
 <meta property="og:title" content="GitHard: boot camp for your GitHub repos">
 <meta property="og:description" content="Your repo's been soft long enough. A Claude Code plugin that sets up and runs GitHub orgs and repos the way well-run projects do.">
 <meta property="og:image" content="https://githard.dev/img/social.png">
+<link rel="canonical" href="https://githard.dev/">
 <meta property="og:url" content="https://githard.dev/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
@@ -40,7 +41,7 @@
       </div>
     </div>
     <figure class="tank">
-      <img src="img/tank.png" width="960" height="1080" alt="Tank, a muscular cartoon bulldog in a drill-sergeant hat and dog tags, arms crossed and scowling.">
+      <picture><source srcset="img/tank.webp" type="image/webp"><img src="img/tank.png" width="960" height="1080" alt="Tank, a muscular cartoon bulldog in a drill-sergeant hat and dog tags, arms crossed and scowling."></picture>
       <figcaption class="bubble">Pinned to a tag? That's not a pin, soldier. That's a wish.</figcaption>
     </figure>
   </div>
@@ -52,13 +53,13 @@
     <p class="intro">This is real output from GitHard's audit. Day 1 is a small Node CLI with a README, a license and a CI file. Day 30 is GitHard's own repo, after its own drills. Pick a day.</p>
     <div class="montage">
       <div class="days" role="group" aria-label="Pick a day">
-        <button class="day" type="button" data-day="1" aria-pressed="true"><b>Day 1</b>Soft. Eleven gaps, six settings nobody's checked.</button>
-        <button class="day" type="button" data-day="30" aria-pressed="false"><b>Day 30</b>Hard. Twenty-two for twenty-two.</button>
+        <button class="day" type="button" data-day="1" aria-pressed="true"><b>Day 1</b>Soft. Twelve gaps, six settings nobody's checked.</button>
+        <button class="day" type="button" data-day="30" aria-pressed="false"><b>Day 30</b>Hard. Twenty-three for twenty-three.</button>
       </div>
       <div class="terminal">
         <div class="bar" id="cmd">$ bash audit.sh</div>
-        <pre id="out" aria-live="polite"></pre>
-        <p class="tally" id="tally"></p>
+        <pre id="out"></pre>
+        <p class="tally" id="tally" aria-live="polite"></p>
       </div>
     </div>
   </div>
@@ -92,7 +93,7 @@
       <article class="drill"><h3>agent-toolkit</h3><p>Picks the Claude Code plugins, MCP servers and language servers your project needs, from vetted sources only, and saves them in the repo for everyone.</p></article>
       <article class="drill"><h3>openssf-badge</h3><p>The OpenSSF Best Practices badge from passing to gold: real status from bestpractices.dev, the documents silver asks for, and the headers gold checks.</p></article>
       <article class="drill"><h3>save-point</h3><p>A handoff file the next session can trust, and decisions written where it'll read them.</p></article>
-      <article class="drill"><h3>using-githard</h3><p>The front door. Sends your request to the right drill, and tells you straight when that drill isn't built yet.</p></article>
+      <article class="drill"><h3>using-githard</h3><p>The front door. Sends your request to the right drill, and tells you straight when a drill is only planned.</p></article>
     </div>
   </div>
 </section>
